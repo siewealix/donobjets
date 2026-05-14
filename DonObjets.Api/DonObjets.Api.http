@@ -1,0 +1,6 @@
+@DonObjets.Api_HostAddress = http://localhost:5091
+
+GET {{DonObjets.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

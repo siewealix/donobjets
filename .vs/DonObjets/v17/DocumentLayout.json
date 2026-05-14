@@ -1,0 +1,473 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WebMVC\\DonObjets\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\middlewares\\securityheadersextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\middlewares\\securityheadersextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\middlewares\\securityheadersmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\middlewares\\securityheadersmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\validations\\nohtmlattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\validations\\nohtmlattribute.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\models\\loginattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\models\\loginattempt.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\donobjets.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\donobjets.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\services\\loginattemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\services\\loginattemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\services\\loginattemptstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\services\\loginattemptstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\services\\iloginattemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\services\\iloginattemptservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\dtos\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\dtos\\identityseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\constants\\accountstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\constants\\accountstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\constants\\approles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\constants\\approles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\models\\refreshtoken.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\dtos\\loginrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\dtos\\userauthdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\dtos\\userauthdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\WebMVC\\DonObjets\\DonObjets.Api\\Migrations\\20260513091002_InitialIdentityAndRefreshTokens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DonObjets.Api\\Migrations\\20260513091002_InitialIdentityAndRefreshTokens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\WebMVC\\DonObjets\\DonObjets.Api\\Migrations\\20260513090532_InitialIdentityAndRefreshTokens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:DonObjets.Api\\Migrations\\20260513090532_InitialIdentityAndRefreshTokens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\migrations\\20260513133757_addloginattempts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\migrations\\20260513133757_addloginattempts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|d:\\webmvc\\donobjets\\donobjets.api\\migrations\\20260513091340_initialidentityandrefreshtokens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD07CC37-7C9D-4B02-9C04-CF5E821BD2C1}|DonObjets.Api\\DonObjets.Api.csproj|solutionrelative:donobjets.api\\migrations\\20260513091340_initialidentityandrefreshtokens.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 273,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SecurityHeadersExtensions.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Middlewares\\SecurityHeadersExtensions.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Middlewares\\SecurityHeadersExtensions.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Middlewares\\SecurityHeadersExtensions.cs*",
+              "RelativeToolTip": "DonObjets.Api\\Middlewares\\SecurityHeadersExtensions.cs*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:39:39.715Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Program.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Program.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Program.cs",
+              "RelativeToolTip": "DonObjets.Api\\Program.cs",
+              "ViewState": "AQIAAHYAAAAAAAAAAAAAAIoAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:59:13.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "SecurityHeadersMiddleware.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Middlewares\\SecurityHeadersMiddleware.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Middlewares\\SecurityHeadersMiddleware.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Middlewares\\SecurityHeadersMiddleware.cs",
+              "RelativeToolTip": "DonObjets.Api\\Middlewares\\SecurityHeadersMiddleware.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACEAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:38:50.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "NoHtmlAttribute.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\validations\\NoHtmlAttribute.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\validations\\NoHtmlAttribute.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\validations\\NoHtmlAttribute.cs",
+              "RelativeToolTip": "DonObjets.Api\\validations\\NoHtmlAttribute.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-14T11:20:20.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginAttempt.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Models\\LoginAttempt.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Models\\LoginAttempt.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Models\\LoginAttempt.cs",
+              "RelativeToolTip": "DonObjets.Api\\Models\\LoginAttempt.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:31:20.35Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "DonObjets.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AQIAAM8AAAAAAAAAAAAYwOIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:39:56.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DonObjets.Api",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DonObjets.Api.csproj",
+              "RelativeDocumentMoniker": "DonObjets.Api\\DonObjets.Api.csproj",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DonObjets.Api.csproj*",
+              "RelativeToolTip": "DonObjets.Api\\DonObjets.Api.csproj*",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-14T11:19:42.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "LoginAttemptStatus.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Services\\LoginAttemptStatus.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Services\\LoginAttemptStatus.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Services\\LoginAttemptStatus.cs",
+              "RelativeToolTip": "DonObjets.Api\\Services\\LoginAttemptStatus.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:42:28.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginAttemptService.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Services\\LoginAttemptService.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Services\\LoginAttemptService.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Services\\LoginAttemptService.cs",
+              "RelativeToolTip": "DonObjets.Api\\Services\\LoginAttemptService.cs",
+              "ViewState": "AQIAAHkAAAAAAAAAAAAYwKsAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:44:05.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ILoginAttemptService.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Services\\ILoginAttemptService.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Services\\ILoginAttemptService.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Services\\ILoginAttemptService.cs",
+              "RelativeToolTip": "DonObjets.Api\\Services\\ILoginAttemptService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:43:10.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "DonObjets.Api\\appsettings.json",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\appsettings.json",
+              "RelativeToolTip": "DonObjets.Api\\appsettings.json",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAACYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-13T08:43:57.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260513133757_AddLoginAttempts.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Migrations\\20260513133757_AddLoginAttempts.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Migrations\\20260513133757_AddLoginAttempts.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Migrations\\20260513133757_AddLoginAttempts.cs",
+              "RelativeToolTip": "DonObjets.Api\\Migrations\\20260513133757_AddLoginAttempts.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T13:37:58.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "DonObjets.Api\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AQIAAIMAAAAAAAAAAAAAAK8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:52:01.126Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccountStatus.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Constants\\AccountStatus.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Constants\\AccountStatus.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Constants\\AccountStatus.cs",
+              "RelativeToolTip": "DonObjets.Api\\Constants\\AccountStatus.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:43:57.968Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AppRoles.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Constants\\AppRoles.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Constants\\AppRoles.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Constants\\AppRoles.cs",
+              "RelativeToolTip": "DonObjets.Api\\Constants\\AppRoles.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAcAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T12:43:09.709Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IdentitySeeder.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DTOs\\IdentitySeeder.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\DTOs\\IdentitySeeder.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DTOs\\IdentitySeeder.cs",
+              "RelativeToolTip": "DonObjets.Api\\DTOs\\IdentitySeeder.cs",
+              "ViewState": "AQIAAC0AAAAAAAAAAAAYwF8AAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:37:37.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DTOs\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\DTOs\\AuthResponse.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DTOs\\AuthResponse.cs",
+              "RelativeToolTip": "DonObjets.Api\\DTOs\\AuthResponse.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAA2AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:21:22.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Services\\TokenService.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Services\\TokenService.cs",
+              "RelativeToolTip": "DonObjets.Api\\Services\\TokenService.cs",
+              "ViewState": "AQIAAF8AAAAAAAAAAAAswHcAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:23:30.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Services\\ITokenService.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Services\\ITokenService.cs",
+              "RelativeToolTip": "DonObjets.Api\\Services\\ITokenService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:22:02.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "RefreshToken.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Models\\RefreshToken.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Models\\RefreshToken.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Models\\RefreshToken.cs",
+              "RelativeToolTip": "DonObjets.Api\\Models\\RefreshToken.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAwAAABCAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:49:45.185Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginRequest.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DTOs\\LoginRequest.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\DTOs\\LoginRequest.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DTOs\\LoginRequest.cs",
+              "RelativeToolTip": "DonObjets.Api\\DTOs\\LoginRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:36:59Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DTOs\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\DTOs\\RegisterRequest.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DTOs\\RegisterRequest.cs",
+              "RelativeToolTip": "DonObjets.Api\\DTOs\\RegisterRequest.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABQAAAAqAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:36:25.526Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UserAuthDto.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DTOs\\UserAuthDto.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\DTOs\\UserAuthDto.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\DTOs\\UserAuthDto.cs",
+              "RelativeToolTip": "DonObjets.Api\\DTOs\\UserAuthDto.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAABGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:20:24.248Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20260513091340_InitialIdentityAndRefreshTokens.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Migrations\\20260513091340_InitialIdentityAndRefreshTokens.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Migrations\\20260513091340_InitialIdentityAndRefreshTokens.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Migrations\\20260513091340_InitialIdentityAndRefreshTokens.cs",
+              "RelativeToolTip": "DonObjets.Api\\Migrations\\20260513091340_InitialIdentityAndRefreshTokens.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:13:41.033Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260513091002_InitialIdentityAndRefreshTokens.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Migrations\\20260513091002_InitialIdentityAndRefreshTokens.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Migrations\\20260513091002_InitialIdentityAndRefreshTokens.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Migrations\\20260513091002_InitialIdentityAndRefreshTokens.cs",
+              "RelativeToolTip": "DonObjets.Api\\Migrations\\20260513091002_InitialIdentityAndRefreshTokens.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:10:02.843Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Models\\ApplicationUser.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "DonObjets.Api\\Models\\ApplicationUser.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T08:48:54.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260513090532_InitialIdentityAndRefreshTokens.cs",
+              "DocumentMoniker": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Migrations\\20260513090532_InitialIdentityAndRefreshTokens.cs",
+              "RelativeDocumentMoniker": "DonObjets.Api\\Migrations\\20260513090532_InitialIdentityAndRefreshTokens.cs",
+              "ToolTip": "D:\\WebMVC\\DonObjets\\DonObjets.Api\\Migrations\\20260513090532_InitialIdentityAndRefreshTokens.cs",
+              "RelativeToolTip": "DonObjets.Api\\Migrations\\20260513090532_InitialIdentityAndRefreshTokens.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-13T09:05:32.562Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
